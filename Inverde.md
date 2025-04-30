@@ -1,0 +1,2 @@
+A Inverde propõe um produto inovador: plantas de interior com vasos equipados com sensores IoT que monitoram umidade, luz e nutrientes, conectados a um aplicativo que orienta os cuidados. O conceito combina decoração natural com tecnologia, atendendo à crescente demanda por soluções práticas e sustentáveis para pessoas com pouco tempo ou experiência em jardinagem.
+### ## 
